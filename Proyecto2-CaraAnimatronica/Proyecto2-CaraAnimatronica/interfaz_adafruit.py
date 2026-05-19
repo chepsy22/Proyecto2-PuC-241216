@@ -4,8 +4,8 @@ import serial
 from Adafruit_IO import MQTTClient
 
 # --- CONFIGURACIÓN DE CREDENCIALES ---
-ADAFRUIT_IO_USERNAME = "josecflores"
-ADAFRUIT_IO_KEY = "aio_mGcM71ZrOYurIVn0CUOPHbAHrkno"
+ADAFRUIT_IO_USERNAME = "usuario de adafruit"
+ADAFRUIT_IO_KEY = "contrasena de adafruit"
 FEED_SEQUENCES = 'secuencias' 
 
 # --- CONFIGURACIÓN SERIAL ---
