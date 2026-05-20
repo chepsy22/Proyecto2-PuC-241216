@@ -1,6 +1,6 @@
 /*
  * adc.h
- * Descripción: Lectura de potenciometros para control manual
+ * descripcion: lectura de potenciometros para control manual
  */ 
 
 #ifndef adc_H_

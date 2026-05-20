@@ -2,5 +2,5 @@ Programacion de Microcontroladores 1
 Jose Carlos Flores Rosales - 241216
 Proyecto 2 - Cara animatronica
 
-Link a video de Youtube:  
-Link a repositorio de Github: 
+Link a video de Youtube:  https://youtu.be/Vhiu39iy-gM
+Link a repositorio de Github: https://github.com/chepsy22/Proyecto2-PuC-241216
